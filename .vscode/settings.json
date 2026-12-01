@@ -1,0 +1,6 @@
+{
+    "rust-analyzer.cargo.targetDir": null,
+    "rust-analyzer.linkedProjects": [
+        "aoc-2026/Cargo.toml"
+    ]
+}
